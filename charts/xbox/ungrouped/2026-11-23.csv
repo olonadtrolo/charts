@@ -1,9 +1,9 @@
 rank,title_id,title,players,percentage
-1,267695549,Fortnite,77655,26.2724
-2,2035456122,Grand Theft Auto VI,76060,25.7328
+1,267695549,Fortnite,77655,26.2723
+2,2035456122,Grand Theft Auto VI,76060,25.7327
 3,342226876,Roblox - Xbox,51153,17.3062
-4,2001700854,Call of Duty®,31503,10.6582
-5,1828326430,Minecraft,24331,8.2317
+4,2001700854,Call of Duty®,31503,10.6581
+5,1828326430,Minecraft,24332,8.232
 6,558797228,Rocket League®,19963,6.7539
 7,972249091,Grand Theft Auto V (Xbox One),17371,5.877
 8,1778348973,Grand Theft Auto Online (Xbox Series X|S),13635,4.613
@@ -13,14 +13,14 @@ rank,title_id,title,players,percentage
 12,1731722945,NBA 2K27 (XBOX Series X|S),8288,2.804
 13,1794906646,Marvel Rivals,6862,2.3216
 14,1840884885,Battlefield™,6523,2.2069
-15,1810111157,Gears of War: E-Day,6345,2.1467
+15,1810111157,Gears of War: E-Day,6345,2.1466
 16,175227487,Apex Legends™,6333,2.1426
 17,1909324253,EA SPORTS FC™ 26 Xbox Series X|S,5946,2.0117
 18,591405932,Red Dead Redemption 2,5714,1.9332
 19,94618376,Overwatch®,5586,1.8899
 20,1962870476,EA SPORTS™ Madden NFL 27,5350,1.81
 21,222473492,Cyberpunk 2077,4586,1.5515
-22,1674575880,EA SPORTS™ College Football 27,4487,1.5181
+22,1674575880,EA SPORTS™ College Football 27,4487,1.518
 23,1631143456,EA SPORTS™ Madden NFL 26,3863,1.3069
 24,2030093255,Forza Horizon 5,3336,1.1286
 25,2106683993,skate.™ (Game Preview),3032,1.0258
@@ -28,7 +28,7 @@ rank,title_id,title,players,percentage
 27,102425831,Dead by Daylight,2728,0.9229
 28,2118102995,EA SPORTS™ College Football 26,2654,0.8979
 29,1870487792,NBA 2K26 for Xbox Series X|S,2600,0.8796
-30,1924639289,HELLDIVERS™ 2,2569,0.8692
+30,1924639289,HELLDIVERS™ 2,2569,0.8691
 31,2118292977,ARC Raiders,2549,0.8624
 32,207015551,theHunter: Call of the Wild™,2310,0.7815
 33,1852068331,EA SPORTS FC™ 26 Xbox One,2275,0.7697
@@ -161,7 +161,7 @@ rank,title_id,title,players,percentage
 160,1925947069,FARCRY 6,568,0.1922
 161,389597738,Terraria,559,0.1891
 162,1852916479,Resident Evil 4,558,0.1888
-163,1960998926,Buckshot Roulette,555,0.1878
+163,1960998926,Buckshot Roulette,556,0.1881
 164,1008687929,Mortal Kombat X,549,0.1857
 165,478449077,World of Warships: Legends,538,0.182
 166,1961305648,Totally Accurate Battle Simulator,536,0.1813
@@ -263,7 +263,7 @@ rank,title_id,title,players,percentage
 262,2054685746,Mass Effect™ Legendary Edition,311,0.1052
 263,1667928394,Halo Wars 2,310,0.1049
 264,1484511986,Battlefield 4,307,0.1039
-265,666757656,Rayman Legends,304,0.1029
+265,666757656,Rayman Legends,304,0.1028
 266,1658822323,Where Winds Meet,303,0.1025
 267,2031971566,A Game About Digging A Hole™,302,0.1022
 268,1874517142,Retro Classics,297,0.1005
@@ -842,14 +842,14 @@ rank,title_id,title,players,percentage
 841,1967707787,War Robots,52,0.0176
 842,1649064189,World of Tanks: HEAT,52,0.0176
 843,1976275779,ARMORED CORE™ VI FIRES OF RUBICON™,51,0.0173
-844,1480657103,Metal Slug 3,51,0.0173
-845,511110146,METRO Last Light Redux (XBOX One),51,0.0173
-846,1893545198,MySims™ Kingdom,51,0.0173
-847,1985144601,Stranded Deep,51,0.0173
-848,2040766801,Test Drive Unlimited Solar Crown,51,0.0173
-849,1161889782, Medal of Honor Airborne,50,0.0169
-850,951560105,Control,50,0.0169
-851,1828870362,DYNASTY WARRIORS 3: Complete Edition Remastered,50,0.0169
+844,1828870362,DYNASTY WARRIORS 3: Complete Edition Remastered,51,0.0173
+845,1480657103,Metal Slug 3,51,0.0173
+846,511110146,METRO Last Light Redux (XBOX One),51,0.0173
+847,1893545198,MySims™ Kingdom,51,0.0173
+848,1985144601,Stranded Deep,51,0.0173
+849,2040766801,Test Drive Unlimited Solar Crown,51,0.0173
+850,1161889782, Medal of Honor Airborne,50,0.0169
+851,951560105,Control,50,0.0169
 852,1790217657,Five Nights at Freddy's 4,50,0.0169
 853,1297287259,Halo: Reach,50,0.0169
 854,217258585,Killing Floor 2,50,0.0169
@@ -1025,7 +1025,7 @@ rank,title_id,title,players,percentage
 1024,2027362653,Ascend to ZERO,36,0.0122
 1025,1480657237,Banjo-Tooie,36,0.0122
 1026,1025057816,Battle Ages,36,0.0122
-1027,337857707,Bendy and the Ink Machine,36,0.0122
+1027,337857707,Bendy and the Ink Machine (Xbox One),36,0.0122
 1028,1890581353,Blasphemous,36,0.0122
 1029,1161889756,Burnout Revenge,36,0.0122
 1030,1723836102,Cookie Clicker,36,0.0122
@@ -1591,7 +1591,7 @@ rank,title_id,title,players,percentage
 1590,2144204141,Achilles: Survivor,13,0.0044
 1591,1431505017,Assassin's Creed Revelations,13,0.0044
 1592,1844143156,Beach Buggy Racing 2: Island Adventure,13,0.0044
-1593,1663573292,Bendy and the Dark Revival,13,0.0044
+1593,1663573292,Bendy and the Dark Revival (Xbox One),13,0.0044
 1594,1841011808,Blizzard® Arcade Collection,13,0.0044
 1595,1801055182,Bounty Star,13,0.0044
 1596,1161889888,C&C Red Alert 3,13,0.0044
@@ -2341,7 +2341,7 @@ rank,title_id,title,players,percentage
 2340,1694852268,Avatar The Last Airbender: Quest for Balance,5,0.0017
 2341,2078107330,Bad Cheese,5,0.0017
 2342,1397032979,BAYONETTA,5,0.0017
-2343,2049111049,Bendy and the Ink Machine (Xbox Series X|S),5,0.0017
+2343,2049111049,Bendy and the Ink Machine,5,0.0017
 2344,1946485937,Besiege Console,5,0.0017
 2345,1952427486,Bloodstained: Ritual of the Night,5,0.0017
 2346,1698796012,Bloons TD 6,5,0.0017
@@ -2517,7 +2517,7 @@ rank,title_id,title,players,percentage
 2516,1161889785,Battlefield: Bad Company,4,0.0014
 2517,2024847837,Bee Simulator,4,0.0014
 2518,1480659459,Bellator: MMA Onslaught,4,0.0014
-2519,1798776797,Bendy and the Dark Revival (Xbox Series X|S),4,0.0014
+2519,1798776797,Bendy and the Dark Revival,4,0.0014
 2520,1723972808,Berry Bury Berry,4,0.0014
 2521,1714151217,Blair Witch,4,0.0014
 2522,1480657786,Bloodforge,4,0.0014
