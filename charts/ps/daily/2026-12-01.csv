@@ -1,25 +1,25 @@
 rank,title_id,title,players,percentage
-1,10000730,Grand Theft Auto VI,21148,41.396
-2,228748,Fortnite,8759,17.1453
-3,223118,Roblox,5816,11.3845
-4,203715,Rocket League®,3175,6.2149
-5,10017332,EA SPORTS FC™ 27,3053,5.9761
-6,10001130,Call of Duty®,2423,4.7429
-7,201930,Grand Theft Auto V,1640,3.2102
-8,10011898,EA SPORTS FC™ 26,1200,2.3489
-9,10018502,NBA 2K27,1109,2.1708
-10,212779,Minecraft,1074,2.1023
-11,203897,Tom Clancy's Rainbow Six Siege,985,1.9281
+1,10000730,Grand Theft Auto VI,21148,41.3944
+2,228748,Fortnite,8759,17.1446
+3,223118,Roblox,5816,11.3841
+4,203715,Rocket League®,3175,6.2146
+5,10017332,EA SPORTS FC™ 27,3053,5.9758
+6,10001130,Call of Duty®,2423,4.7427
+7,201930,Grand Theft Auto V,1640,3.2101
+8,10011898,EA SPORTS FC™ 26,1200,2.3488
+9,10018502,NBA 2K27,1109,2.1707
+10,212779,Minecraft,1074,2.1022
+11,203897,Tom Clancy's Rainbow Six Siege,985,1.928
 12,10010451,Marvel Rivals,711,1.3917
-13,232352,Apex Legends™,640,1.2528
+13,232352,Apex Legends™,640,1.2527
 14,10016736,EA SPORTS™ Madden NFL 27,554,1.0844
 15,10002427,eFootball™,543,1.0629
-16,10016592,EA SPORTS™ College Football 27,438,0.8574
-17,216627,Overwatch®,417,0.8163
-18,10014149,NBA 2K26,363,0.7106
+16,10016592,EA SPORTS™ College Football 27,438,0.8573
+17,216627,Overwatch®,417,0.8162
+18,10014149,NBA 2K26,363,0.7105
 19,209441,Red Dead Redemption 2,341,0.6675
 20,10010048,VALORANT,308,0.6029
-21,227319,Dead by Daylight,269,0.5266
+21,227319,Dead by Daylight,269,0.5265
 22,10009762,EA SPORTS FC™ 25,267,0.5226
 23,10009568,Battlefield™ 6,231,0.4522
 24,10006353,skate.™,221,0.4326
@@ -28,7 +28,7 @@ rank,title_id,title,players,percentage
 27,10000229,ASTRO's PLAYROOM,197,0.3856
 28,10002313,The Crew Motorfest,191,0.3739
 29,10017658,Call of Duty®: Black Ops II,184,0.3602
-30,10000956,Gran Turismo® 7,182,0.3563
+30,10000956,Gran Turismo® 7,182,0.3562
 31,10000896,Genshin Impact 6th Anniversary,176,0.3445
 32,10002456,Marvel's Spider-Man 2,173,0.3386
 33,10015430,MLB® The Show™ 26,171,0.3347
@@ -41,8 +41,8 @@ rank,title_id,title,players,percentage
 40,10011645,Call of Duty®: Modern Warfare® III,148,0.2897
 41,10015300,WWE 2K26,126,0.2466
 42,10000657,HELLDIVERS™ 2,123,0.2408
-43,10012463,EA SPORTS™ College Football 26,121,0.2369
-44,10011830,F1® 25,121,0.2369
+43,10012463,EA SPORTS™ College Football 26,121,0.2368
+44,10011830,F1® 25,121,0.2368
 45,200763,Call of Duty®: Black Ops III,119,0.2329
 46,10013165,Call of Duty®: Black Ops 6,112,0.2192
 47,10003354,Fall Guys,111,0.2173
@@ -69,8 +69,8 @@ rank,title_id,title,players,percentage
 68,10007902,DRAGON BALL: Sparking! ZERO,76,0.1488
 69,201061,Dead Island 2,75,0.1468
 70,232447,Hogwarts Legacy,75,0.1468
-71,10002684,ASTRO BOT,74,0.1449
-72,10005275,Honkai: Star Rail,74,0.1449
+71,10002684,ASTRO BOT,74,0.1448
+72,10005275,Honkai: Star Rail,74,0.1448
 73,216234,Gang Beasts,73,0.1429
 74,10006270,TEKKEN 8,73,0.1429
 75,10008286,ARK: Survival Ascended,72,0.1409
@@ -138,10 +138,10 @@ rank,title_id,title,players,percentage
 137,10001988,The Outlast Trials,35,0.0685
 138,10007669,Gorilla Tag,34,0.0666
 139,10006239,Madden NFL 24,34,0.0666
-140,200520,Bloodborne™,33,0.0646
-141,227115,Call of Duty®: WWII,33,0.0646
-142,10002630,The Binding of Isaac: Repentance,33,0.0646
-143,217611,3on3 Freestyle,32,0.0626
+140,217611,3on3 Freestyle,33,0.0646
+141,200520,Bloodborne™,33,0.0646
+142,227115,Call of Duty®: WWII,33,0.0646
+143,10002630,The Binding of Isaac: Repentance,33,0.0646
 144,227649,Crash Bandicoot N. Sane Trilogy,32,0.0626
 145,231363,MOBILE SUIT GUNDAM BATTLE OPERATION 2,32,0.0626
 146,10016581,MotoGP™26,32,0.0626
@@ -167,12 +167,12 @@ rank,title_id,title,players,percentage
 166,10000248,HITMAN World of Assassination,28,0.0548
 167,10009213,Ready or Not,28,0.0548
 168,10005318,The First Descendant,28,0.0548
-169,228720,Fishing Planet,27,0.0529
-170,232654,Hollow Knight,27,0.0529
-171,10001269,Need for Speed™ Unbound,27,0.0529
-172,229500,RESIDENT EVIL 2,27,0.0529
-173,10000177,Sackboy: A Big Adventure,27,0.0529
-174,10002694,The Last of Us™ Part I,27,0.0529
+169,228720,Fishing Planet,27,0.0528
+170,232654,Hollow Knight,27,0.0528
+171,10001269,Need for Speed™ Unbound,27,0.0528
+172,229500,RESIDENT EVIL 2,27,0.0528
+173,10000177,Sackboy: A Big Adventure,27,0.0528
+174,10002694,The Last of Us™ Part I,27,0.0528
 175,227447,NARUTO TO BORUTO: SHINOBI STRIKER,26,0.0509
 176,223086,Need for Speed™ Payback,26,0.0509
 177,205353,Uncharted™: The Nathan Drake Collection,26,0.0509
@@ -389,36 +389,36 @@ rank,title_id,title,players,percentage
 388,10002719,The Texas Chain Saw Massacre,9,0.0176
 389,232581,Watch Dogs: Legion,9,0.0176
 390,10003284,Aimlabs,8,0.0157
-391,205920,Assetto Corsa,8,0.0157
-392,234902,Assetto Corsa Competizione,8,0.0157
-393,10016190,BALL x PIT,8,0.0157
-394,200759,Call of Duty® Ghosts,8,0.0157
-395,221941,Call of Duty®: Modern Warfare® Remastered,8,0.0157
-396,10005732,Cities: Skylines - Remastered,8,0.0157
-397,231261,Conan Exiles,8,0.0157
-398,227315,Devil May Cry 5 Series,8,0.0157
-399,201406,FIFA 16,8,0.0157
-400,201957,Grand Theft Auto: San Andreas,8,0.0157
-401,10008048,Grounded PS4® & PS5®,8,0.0157
-402,231308,INAZUMA ELEVEN: Victory Road,8,0.0157
-403,10005862,Jujutsu Kaisen Cursed Clash,8,0.0157
-404,10002577,Jurassic World Evolution 2,8,0.0157
-405,10016868,NEIGHBORS: Suburban Warfare,8,0.0157
-406,217642,Neverwinter,8,0.0157
-407,234658,Plants vs. Zombies: Battle for Neighborville™,8,0.0157
-408,10007566,PlateUp!,8,0.0157
-409,10000663,POLICE SIMULATOR: PATROL OFFICERS,8,0.0157
-410,10009028,Poppy Playtime: Chapter 1,8,0.0157
-411,233069,RESIDENT EVIL 3,8,0.0157
-412,231844,Shadow of the Tomb Raider,8,0.0157
-413,232176,Spyro™ Reignited Trilogy,8,0.0157
-414,10010248,The Elder Scrolls IV: Oblivion Remastered,8,0.0157
-415,10008034,Throne and Liberty,8,0.0157
-416,232589,Vigor,8,0.0157
-417,10016825,Warhammer Survivors,8,0.0157
-418,10007749,Who's Your Daddy?!,8,0.0157
-419,221661,ACE COMBAT™ 7: SKIES UNKNOWN,7,0.0137
-420,200089,Assassin's Creed® IV Black Flag,7,0.0137
+391,200089,Assassin's Creed® IV Black Flag,8,0.0157
+392,205920,Assetto Corsa,8,0.0157
+393,234902,Assetto Corsa Competizione,8,0.0157
+394,10016190,BALL x PIT,8,0.0157
+395,200759,Call of Duty® Ghosts,8,0.0157
+396,221941,Call of Duty®: Modern Warfare® Remastered,8,0.0157
+397,10005732,Cities: Skylines - Remastered,8,0.0157
+398,231261,Conan Exiles,8,0.0157
+399,227315,Devil May Cry 5 Series,8,0.0157
+400,201406,FIFA 16,8,0.0157
+401,201957,Grand Theft Auto: San Andreas,8,0.0157
+402,10008048,Grounded PS4® & PS5®,8,0.0157
+403,231308,INAZUMA ELEVEN: Victory Road,8,0.0157
+404,10005862,Jujutsu Kaisen Cursed Clash,8,0.0157
+405,10002577,Jurassic World Evolution 2,8,0.0157
+406,10016868,NEIGHBORS: Suburban Warfare,8,0.0157
+407,217642,Neverwinter,8,0.0157
+408,234658,Plants vs. Zombies: Battle for Neighborville™,8,0.0157
+409,10007566,PlateUp!,8,0.0157
+410,10000663,POLICE SIMULATOR: PATROL OFFICERS,8,0.0157
+411,10009028,Poppy Playtime: Chapter 1,8,0.0157
+412,233069,RESIDENT EVIL 3,8,0.0157
+413,231844,Shadow of the Tomb Raider,8,0.0157
+414,232176,Spyro™ Reignited Trilogy,8,0.0157
+415,10010248,The Elder Scrolls IV: Oblivion Remastered,8,0.0157
+416,10008034,Throne and Liberty,8,0.0157
+417,232589,Vigor,8,0.0157
+418,10016825,Warhammer Survivors,8,0.0157
+419,10007749,Who's Your Daddy?!,8,0.0157
+420,221661,ACE COMBAT™ 7: SKIES UNKNOWN,7,0.0137
 421,233064,Back 4 Blood,7,0.0137
 422,10001234,Call of Duty®: Vanguard,7,0.0137
 423,10001917,CarX Street,7,0.0137
