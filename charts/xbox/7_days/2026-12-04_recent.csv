@@ -1,5 +1,5 @@
 rank,title_id,title,players,percentage,release_date
-1,2035456122,Grand Theft Auto VI,119934,38.8166,2026-11-18
+1,2035456122,Grand Theft Auto VI,119934,38.8152,2026-11-18
 97,1820798557,Arkheron (Game Preview),861,0.2787,2026-11-27
 98,1613107993,Hela: of Mice & Magic,855,0.2767,2026-11-30
 124,1818012761,Warhammer Survivors,664,0.2149,2026-11-09
@@ -7,8 +7,9 @@ rank,title_id,title,players,percentage,release_date
 210,2142328264,Football Manager 27 Console,353,0.1142,2026-11-10
 254,2033987728,FreeStyle Football 2,280,0.0906,2026-12-03
 312,2133156751,A Game About Digging A Hole™ Together,217,0.0702,2026-12-04
+330,1651188120,Path of Exile 2,201,0.0651,2026-12-10
 474,2135478867,Idle Breaker,120,0.0388,2026-11-27
-481,1851446439,TANUKI: Pon's Summer,118,0.0382,2026-11-09
+480,1851446439,TANUKI: Pon's Summer,119,0.0385,2026-11-09
 486,1664599867,BOMBANANA!,116,0.0375,2026-11-13
 562,1623261810,Geo Book,92,0.0298,2026-11-20
 576,1934950019,Bunker Tidy Up,89,0.0288,2026-11-27
@@ -21,7 +22,7 @@ rank,title_id,title,players,percentage,release_date
 833,1960243988,Truck World: Australia (Game Preview),47,0.0152,2026-11-05
 948,1804460171,Machine Party,36,0.0117,2026-11-26
 1129,1869645053,Checkers - Game,26,0.0084,2026-11-14
-1207,1796773093,Storage Hunter Simulator,23,0.0074,2026-11-24
+1208,1796773093,Storage Hunter Simulator,23,0.0074,2026-11-24
 1346,1973003306,Supermarket - Tidy Up!,18,0.0058,2026-11-12
 1493,1927084845,The Spotter: Dig or Die,14,0.0045,2026-11-23
 1499,1944939236,Weed Supermarket Simulator,14,0.0045,2026-11-12
