@@ -2586,44 +2586,64 @@
             "unique_users": 263695
         },
         "2026-12-14": {
-            "compilation_time": "2026-12-21 23:52:32",
+            "compilation_time": "2026-12-25 08:15:08",
             "total_sessions": 609000,
             "unique_users": 266788
         },
         "2026-12-15": {
-            "compilation_time": "2026-12-21 23:52:43",
-            "total_sessions": 612960,
-            "unique_users": 261728
+            "compilation_time": "2026-12-25 08:15:19",
+            "total_sessions": 614138,
+            "unique_users": 262688
         },
         "2026-12-16": {
-            "compilation_time": "2026-12-21 23:52:54",
-            "total_sessions": 638919,
-            "unique_users": 261742
+            "compilation_time": "2026-12-25 08:15:31",
+            "total_sessions": 647268,
+            "unique_users": 267871
         },
         "2026-12-17": {
-            "compilation_time": "2026-12-21 23:53:06",
-            "total_sessions": 647318,
-            "unique_users": 257287
+            "compilation_time": "2026-12-25 08:15:43",
+            "total_sessions": 671152,
+            "unique_users": 273465
         },
         "2026-12-18": {
-            "compilation_time": "2026-12-21 23:53:18",
-            "total_sessions": 654755,
-            "unique_users": 256270
+            "compilation_time": "2026-12-25 08:15:55",
+            "total_sessions": 702424,
+            "unique_users": 285822
         },
         "2026-12-19": {
-            "compilation_time": "2026-12-21 23:53:31",
-            "total_sessions": 662247,
-            "unique_users": 254943
+            "compilation_time": "2026-12-25 08:16:09",
+            "total_sessions": 742078,
+            "unique_users": 299340
         },
         "2026-12-20": {
-            "compilation_time": "2026-12-21 23:53:42",
-            "total_sessions": 629040,
-            "unique_users": 246141
+            "compilation_time": "2026-12-25 08:16:24",
+            "total_sessions": 748300,
+            "unique_users": 304830
         },
         "2026-12-21": {
-            "compilation_time": "2026-12-21 23:53:52",
-            "total_sessions": 567283,
-            "unique_users": 225541
+            "compilation_time": "2026-12-25 08:16:40",
+            "total_sessions": 740387,
+            "unique_users": 299697
+        },
+        "2026-12-22": {
+            "compilation_time": "2026-12-25 08:16:59",
+            "total_sessions": 738359,
+            "unique_users": 292152
+        },
+        "2026-12-23": {
+            "compilation_time": "2026-12-25 08:17:15",
+            "total_sessions": 721857,
+            "unique_users": 272958
+        },
+        "2026-12-24": {
+            "compilation_time": "2026-12-25 08:17:27",
+            "total_sessions": 677521,
+            "unique_users": 249646
+        },
+        "2026-12-25": {
+            "compilation_time": "2026-12-25 08:17:38",
+            "total_sessions": 577818,
+            "unique_users": 220683
         }
     },
     "ungrouped": {
@@ -5213,44 +5233,64 @@
             "unique_users": 264027
         },
         "2026-12-14": {
-            "compilation_time": "2026-12-21 23:52:38",
+            "compilation_time": "2026-12-25 08:15:14",
             "total_sessions": 611641,
             "unique_users": 267109
         },
         "2026-12-15": {
-            "compilation_time": "2026-12-21 23:52:48",
-            "total_sessions": 615840,
-            "unique_users": 262025
+            "compilation_time": "2026-12-25 08:15:24",
+            "total_sessions": 617024,
+            "unique_users": 262990
         },
         "2026-12-16": {
-            "compilation_time": "2026-12-21 23:53:00",
-            "total_sessions": 641875,
-            "unique_users": 261986
+            "compilation_time": "2026-12-25 08:15:36",
+            "total_sessions": 650277,
+            "unique_users": 268148
         },
         "2026-12-17": {
-            "compilation_time": "2026-12-21 23:53:12",
-            "total_sessions": 650323,
-            "unique_users": 257494
+            "compilation_time": "2026-12-25 08:15:48",
+            "total_sessions": 674282,
+            "unique_users": 273730
         },
         "2026-12-18": {
-            "compilation_time": "2026-12-21 23:53:23",
-            "total_sessions": 657567,
-            "unique_users": 256438
+            "compilation_time": "2026-12-25 08:16:01",
+            "total_sessions": 705542,
+            "unique_users": 286091
         },
         "2026-12-19": {
-            "compilation_time": "2026-12-21 23:53:35",
-            "total_sessions": 664604,
-            "unique_users": 255036
+            "compilation_time": "2026-12-25 08:16:16",
+            "total_sessions": 744964,
+            "unique_users": 299574
         },
         "2026-12-20": {
-            "compilation_time": "2026-12-21 23:53:47",
-            "total_sessions": 630940,
-            "unique_users": 246198
+            "compilation_time": "2026-12-25 08:16:32",
+            "total_sessions": 750921,
+            "unique_users": 305030
         },
         "2026-12-21": {
-            "compilation_time": "2026-12-21 23:53:57",
-            "total_sessions": 568839,
-            "unique_users": 225582
+            "compilation_time": "2026-12-25 08:16:48",
+            "total_sessions": 742905,
+            "unique_users": 299863
+        },
+        "2026-12-22": {
+            "compilation_time": "2026-12-25 08:17:07",
+            "total_sessions": 740715,
+            "unique_users": 292271
+        },
+        "2026-12-23": {
+            "compilation_time": "2026-12-25 08:17:20",
+            "total_sessions": 724087,
+            "unique_users": 273018
+        },
+        "2026-12-24": {
+            "compilation_time": "2026-12-25 08:17:32",
+            "total_sessions": 679533,
+            "unique_users": 249684
+        },
+        "2026-12-25": {
+            "compilation_time": "2026-12-25 08:17:42",
+            "total_sessions": 579399,
+            "unique_users": 220716
         }
     },
     "daily": {
@@ -7860,19 +7900,39 @@
             "unique_users": 49687
         },
         "2026-12-18": {
-            "compilation_time": "2026-12-21 23:53:24",
-            "total_sessions": 76647,
-            "unique_users": 48812
+            "compilation_time": "2026-12-25 08:16:02",
+            "total_sessions": 76648,
+            "unique_users": 48813
         },
         "2026-12-19": {
-            "compilation_time": "2026-12-21 23:53:37",
-            "total_sessions": 100717,
-            "unique_users": 59671
+            "compilation_time": "2026-12-25 08:16:17",
+            "total_sessions": 103255,
+            "unique_users": 61606
         },
         "2026-12-20": {
-            "compilation_time": "2026-12-21 23:53:48",
-            "total_sessions": 70969,
-            "unique_users": 42500
+            "compilation_time": "2026-12-25 08:16:33",
+            "total_sessions": 88615,
+            "unique_users": 54592
+        },
+        "2026-12-21": {
+            "compilation_time": "2026-12-25 08:16:49",
+            "total_sessions": 74944,
+            "unique_users": 47244
+        },
+        "2026-12-22": {
+            "compilation_time": "2026-12-25 08:17:08",
+            "total_sessions": 91858,
+            "unique_users": 56080
+        },
+        "2026-12-23": {
+            "compilation_time": "2026-12-25 08:17:22",
+            "total_sessions": 94752,
+            "unique_users": 56970
+        },
+        "2026-12-24": {
+            "compilation_time": "2026-12-25 08:17:33",
+            "total_sessions": 58593,
+            "unique_users": 33736
         }
     }
 }
