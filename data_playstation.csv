@@ -273,6 +273,7 @@ title_id,title_name,release_date
 200263,Aaru's Awakening,2015-04-06
 10002968,Abandoned,2027-12-31
 10011603,Abathor,2024-07-25
+10022159,Abbie's Farm for Kids and Toddlers,
 10012483,Abiotic Factor,2025-07-22
 231724,AboKhashem,2018-02-23
 10001646,Aborigenus,2021-02-19
@@ -355,8 +356,8 @@ title_id,title_name,release_date
 228665,ACA NEOGEO SAMURAI SHODOWN II,2017-10-10
 204482,ACA NEOGEO SAMURAI SHODOWN III,2018-04-18
 211289,ACA NEOGEO SAMURAI SHODOWN IV,2018-06-07
-10003918,ACA NEOGEO SAMURAI SHODOWN V,2022-04-28
 211290,ACA NEOGEO SAMURAI SHODOWN V,2019-03-11
+10003918,ACA NEOGEO SAMURAI SHODOWN V,2022-04-28
 10003919,ACA NEOGEO SAMURAI SHODOWN V SPECIAL,2019-04-18
 232596,ACA NEOGEO SAVAGE REIGN,2019-07-15
 224808,ACA NEOGEO SENGOKU,2017-03-15
@@ -613,6 +614,7 @@ title_id,title_name,release_date
 10017905,Airplane Delivery Simulator 2026: Realistic Geographical,2026-12-31
 10015277,Airplane Flight Simulator : Combat Zone,2025-07-24
 10012694,Airplane Flight Simulator : EVO,2025-05-10
+10022074,Airplane Flight Simulator VR,2027-12-31
 10008779,Airplane Racing Championship,2025-04-25
 10017290,Airport Baggage Simulator,2026-09-17
 10014520,Airport Manager Simulator 2025,2025-05-09
@@ -656,14 +658,15 @@ title_id,title_name,release_date
 10008222,Alchemy Garden,2023-09-07
 10019012,Alchewizard,2026-03-23
 10002699,Alder's Blood: Definitive Edition,2022-04-28
+10017022,Ale & Tale Tavern,2026-10-28
 10013712,Ale Tavern Simulator,2025-01-31
 10013808,Aleesha's Tower,2026-06-10
 206057,Alekhine's Gun,2016-03-01
 10019003,ALERT: EXPOSURE,2027-12-31
 10021108,Alex Hill: Whispers at White Oak Inn,
 10000812,ALEX KIDD IN MIRACLE WORLD DX,2021-06-22
-10021088,Alex the Rabbit,
 10019866,Alex the Rabbit,
+10021088,Alex the Rabbit,
 10004186,Alexio,2021-12-10
 10002272,Alfred Hitchcock - Vertigo,2022-10-04
 10008387,Alice Escaped!,2023-08-24
@@ -850,8 +853,8 @@ title_id,title_name,release_date
 10002036,Angry Alligator,2021-11-30
 10013612,Angry Battalion,2025-03-06
 213407,Angry Birds Star Wars,2013-11-15
-233484,Angry Birds VR: Isle of Pigs,2019-03-25
 10008009,Angry Birds VR: Isle of Pigs,2023-10-10
+233484,Angry Birds VR: Isle of Pigs,2019-03-25
 10013443,Angry Bunnies,2025-01-17
 10017468,Angry Cat,2025-12-19
 10014313,Angry Video Game Nerd 8-bit,2025-10-23
@@ -884,6 +887,7 @@ title_id,title_name,release_date
 10004542,ANIMAL WELL,2024-05-09
 10009227,Animalistic: Last Man on Earth,2023-12-05
 10010155,Animals Drop,2024-03-01
+10022140,Animals Survival,2027-02-02
 10016085,Anime Assault: Hentai Girls 2025,2025-08-21
 10017666,Anime Christmas Uni,2025-12-04
 10011164,Anime Dance-Off – Around the World,2024-12-20
@@ -1052,8 +1056,10 @@ title_id,title_name,release_date
 10020156,Arcade Archives 2 EXZISUS,2026-11-04
 10020246,Arcade Archives 2 FIGHTING GOLF,2026-10-07
 10020511,Arcade Archives 2 FRONT LINE,2026-12-10
+10019571,Arcade Archives 2 GAIAPOLIS,2026-12-24
 10016904,Arcade Archives 2 GALACTIC WARRIORS,2025-11-13
 10016403,Arcade Archives 2 GEE BEE,2025-10-02
+10020514,Arcade Archives 2 GUZZLER,2026-12-24
 10019187,Arcade Archives 2 HYPER CRASH,2026-07-09
 10019709,Arcade Archives 2 KARNOV,2026-09-09
 10018241,Arcade Archives 2 KONAMI GT,2026-04-16
@@ -1073,10 +1079,12 @@ title_id,title_name,release_date
 10018385,Arcade Archives 2 POLARIS,2026-04-09
 10017501,Arcade Archives 2 QUESTER,2026-01-29
 10018981,Arcade Archives 2 RACK'EM UP,2026-06-11
+10020512,Arcade Archives 2 RADICAL RADIAL,2026-12-17
 10020277,Arcade Archives 2 RAINBOW ISLANDS,2026-11-26
 10017737,Arcade Archives 2 Rave Racer,2026-02-26
 10020275,Arcade Archives 2 REZON,2026-11-11
 10014347,Arcade Archives 2 RIDGE RACER,2025-06-05
+10019756,Arcade Archives 2 RIDGE RACER 2,2026-12-17
 10017050,Arcade Archives 2 ROC'N ROPE,2025-12-11
 10019264,Arcade Archives 2 SATAN OF SATURN,2026-08-26
 10016402,Arcade Archives 2 SCION,2025-10-30
@@ -1430,8 +1438,8 @@ title_id,title_name,release_date
 10015960,Arcade Archives VIDEO HUSTLER,2025-09-11
 234522,Arcade Archives VIGILANTE,2019-09-04
 10011475,Arcade Archives VIOLENCE FIGHT,2024-10-17
-10011824,Arcade Archives VIPER PHASE 1,2024-12-12
 10013635,Arcade Archives VIPER PHASE 1,2025-02-02
+10011824,Arcade Archives VIPER PHASE 1,2024-12-12
 10010054,Arcade Archives VOLFIED,2024-03-28
 10011515,Arcade Archives VS. BATTLE CITY,2024-09-12
 234880,Arcade Archives VS. CASTLEVANIA,2019-10-16
@@ -1500,6 +1508,7 @@ title_id,title_name,release_date
 10006894,ArcRunner,2024-04-18
 10013179,Arctic Awakening,2025-09-18
 10017985,Arctic Eggs,
+10021361,Arctic Research: Dig Them Up!,
 10018395,Are We There? Van Survivors,2026-12-31
 10002864,Are You Smarter Than A 5th Grader?,2022-08-23
 10017329,Area 51 : Secret Lab,2026-12-31
@@ -1520,8 +1529,8 @@ title_id,title_name,release_date
 232441,Arise: A simple story,2023-03-16
 10015498,Arisen Force: LifeDevotee,2025-09-12
 10015987,Arisen Force: Vonimir,2027-01-18
-10019858,Arizona Sunshine®,2027-01-21
 227097,Arizona Sunshine®,2024-10-17
+10019858,Arizona Sunshine®,2027-01-21
 10008622,Arizona Sunshine® VR 2,2023-12-07
 229885,ARK Park,2018-03-21
 10008286,ARK: Survival Ascended,2023-11-30
@@ -1575,6 +1584,8 @@ title_id,title_name,release_date
 10016266,ASCENDANCE UNBOUND,2025-12-12
 205974,Ascendant,2015-09-07
 10002562,Ascendshaft and Endless Shaft,2022-11-12
+10022137,ASCII Uprising: Data Factory,2027-01-31
+10022132,ASCII Uprising: Virus Purge,
 10002057,Asdivine Cross,2021-03-05
 233228,Asdivine Dios,2019-07-01
 222913,Asdivine Hearts,2017-01-10
@@ -1601,6 +1612,7 @@ title_id,title_name,release_date
 10013718,Asphalt Racing Bundle Hypercar & Speedway,2026-04-03
 10013717,Asphalt Racing Bundle Speedway & Grand Prix,2026-03-06
 10005537,Aspire: Ina's Tale,2022-10-21
+10022016,ASPIS,2027-03-31
 10021863,ASRĀR,2027-01-29
 10013987,Assassin's Creed Black Flag Resynced,2026-07-09
 225519,Assassin's Creed The Ezio Collection,2016-11-15
@@ -1659,6 +1671,7 @@ title_id,title_name,release_date
 10007882,Astro Flame: Starfighter,2023-08-15
 10009841,Astro Miner,2023-12-22
 10009784,Astro Rangers,2024-01-19
+10022130,Astroblaze DX,
 10009270,Astrolander,2027-12-31
 232138,Astrology and Horoscope Premium,2018-12-06
 10014970,Astronaut Simulator,2026-03-27
@@ -1830,6 +1843,7 @@ title_id,title_name,release_date
 10013180,Backrooms Level X,2026-02-19
 10019947,Backrooms Origins: Online,2026-06-30
 10017636,Backrooms: Duck Escape,2025-11-26
+10022119,BACKROOMS: ESCAPE OR DIE,2027-12-31
 10015041,Backrooms: Escape Together,2026-06-18
 10014272,Backrooms: Exit from Supermarket Horror,2025-02-28
 10020478,Backrooms: Extractions,
@@ -1914,8 +1928,8 @@ title_id,title_name,release_date
 10013186,Bangman,2025-08-15
 10006098,Banishers: Ghosts of New Eden,2024-02-13
 10016822,Bank Owner Simulator,2026-12-31
-10019270,Banker Simulator,2027-12-31
 10018418,Banker Simulator,2026-10-03
+10019270,Banker Simulator,2027-12-31
 10000241,Banner of the Maid,2024-12-17
 216425,Banner Saga 2,2016-07-04
 231066,Banner Saga 3,2018-07-25
@@ -2115,8 +2129,8 @@ title_id,title_name,release_date
 229756,Ben 10,2017-11-14
 234613,Ben 10: Power Trip!,2020-10-08
 10019642,Bench Simulator,2026-05-28
-10006221,Bendy and the Dark Revival,2023-03-01
 10013480,Bendy and the Dark Revival,2025-07-11
+10006221,Bendy and the Dark Revival,2023-03-01
 10013479,Bendy and the Ink Machine,2025-05-09
 232792,Bendy and the Ink Machine,2018-11-20
 10014263,Bendy: Lone Wolf,2025-08-15
@@ -2289,6 +2303,7 @@ title_id,title_name,release_date
 10021614,Blacksmith Reforged VR,2026-12-11
 10014845,Blacksmith Simulator,2025-06-27
 10005586,BLACKTAIL,2022-12-15
+10021229,Blackthorn Arena: Reforged Deluxe,2027-01-11
 10011712,Blacktop Hoops VR,2025-09-30
 10000455,Blackwind,2022-01-20
 216087,Blackwood Crossing,2017-04-03
@@ -2302,11 +2317,12 @@ title_id,title_name,release_date
 228678,Blade Strangers,2018-08-27
 10000761,Bladed Fury,2021-03-25
 10013914,Blades & Battles,2026-09-28
+10021190,Blades For Hire,2027-02-17
 10011854,Blades of Fire,2025-05-22
 10017493,Blades of Vharan,2026-03-13
 200528,BLADESTORM: Nightmare,2015-04-13
-235083,Blair Witch,2019-12-03
 10000989,Blair Witch,2020-07-08
+235083,Blair Witch,2019-12-03
 10011484,Blankspace,2025-04-02
 234422,Blasphemous,2019-09-09
 10007264,Blasphemous 2,2023-08-24
@@ -2371,6 +2387,7 @@ title_id,title_name,release_date
 10014722,Blocky Blast,2025-05-09
 10009040,Blocky Farm,2024-08-30
 10019350,Blocky Powers,2026-10-02
+10022173,Bloo Kid,
 234047,Blood & Truth,2019-05-27
 200521,Blood Bowl 2,2015-09-21
 10000371,Blood Bowl 3,2023-02-23
@@ -2612,6 +2629,7 @@ title_id,title_name,release_date
 10005111,Breakin Bricks,2022-04-29
 10016138,BREAKING BRICKS,2025-07-31
 10004711,Breaking Enigma,2022-08-26
+10022099,Breaking Enigma 3D,
 10018138,Breaking Gates,
 10003804,Breakneck City,2022-01-05
 10013739,Breakout Beyond,2025-03-25
@@ -2784,6 +2802,7 @@ title_id,title_name,release_date
 10009498,Burning Secrets - A Bara Visual Novel,2023-11-10
 10009108,Burnout Chaos: Drift Car Project,2024-02-02
 231473,Burnout Paradise Remastered,2018-03-15
+10006877,Burrow Bakery,
 10007156,Burrow of the Fallen Bear: A Gay Furry Visual Novel,2023-01-12
 10012396,Burst Hero,2024-09-24
 10010756,Bus Bound,2026-04-30
@@ -2804,8 +2823,8 @@ title_id,title_name,release_date
 10016355,Business Trucker,2026-12-31
 10012040,Bust a Block - PS4 & PS5,2024-10-10
 10012248,Bust A Block 2 - PS4 & PS5,2024-11-21
-10001935,Buster's Quest,2021-02-23
 10001743,Buster's Quest,2020-12-01
+10001935,Buster's Quest,2021-02-23
 10010802,Busway Islands - Puzzle,2024-07-31
 10020271,Busy Bar - World Tour,2026-08-14
 227103,BUTCHER,2017-05-08
@@ -2835,7 +2854,9 @@ title_id,title_name,release_date
 10000742,Cake Bash,2020-10-15
 10003783,Cake Invaders,2022-01-26
 10016150,Cakey's Twisted Bakery,2026-01-08
+10017499,Caladrius 2 / Dark Element,2027-01-27
 200749,Caladrius Blaze,2016-08-08
+10020955,Calame,
 10008990,Calamity Angels: Special Delivery,2025-06-26
 10016298,CALC+-,2025-08-18
 10018505,Calculator,
@@ -2918,6 +2939,7 @@ title_id,title_name,release_date
 10015782,Cappuccino Assassino Shooter,2025-06-26
 10010679,Capsule Fight,2024-04-23
 200638,Capsule Force,2015-08-24
+10021317,Captain's Quarters,
 10011547,Captain Blood,2025-05-06
 10008621,Captain Bones,2025-10-28
 234668,Captain Cat,2019-07-15
@@ -2977,8 +2999,8 @@ title_id,title_name,release_date
 10011481,Cards We're Dealt,2025-10-09
 10013309,Care Bears: To The Rescue,2025-03-06
 10011832,Care Bears: Unlock the Magic,2025-03-27
-10011294,Caretaker,2024-07-05
 232291,Caretaker,2019-03-05
+10011294,Caretaker,2024-07-05
 10020697,Cargo Hunters,
 10020859,Cargo Rail Tycoon,2026-09-25
 10017938,Cargo Runner - Mars,2026-02-12
@@ -3647,12 +3669,14 @@ title_id,title_name,release_date
 10015797,Console Archives MAGMAX,2026-05-07
 10016110,Console Archives Master of Monsters: Disciples of Gaia,2026-05-14
 10018913,Console Archives Mezase!! SENKYU-OH,2026-11-26
+10019776,Console Archives NEKOZAMURAI,2026-12-17
 10015801,Console Archives Ninja-Kid II,2026-03-19
 10015794,Console Archives NINJA GAIDEN II: THE DARK SWORD OF CHAOS,2026-02-14
 10015805,Console Archives Ninja Gaiden III: The Ancient Ship of Doom,2026-04-23
 10015706,Console Archives Nobunaga's Ambition,2026-03-05
 10015812,Console Archives Nobunaga's Ambition II,2026-09-09
 10016339,Console Archives Oda Nobunaga Den,2026-11-11
+10019778,Console Archives RAIDEN DX,2026-12-24
 10019628,Console Archives RAIDEN PROJECT,2026-10-21
 10019067,Console Archives Rhapsody II: Ballad of the Little Princess,2026-08-20
 10017490,Console Archives Rhapsody: A Musical Adventure,2026-07-09
@@ -3716,6 +3740,8 @@ title_id,title_name,release_date
 10001813,Cooking Mama: Cookstar,2021-03-26
 10001366,Cooking Simulator,2021-05-20
 10009042,Cooking Simulator VR,2023-12-15
+10022128,Cooking Simulator: BBQ,
+10022126,Cooking Simulator: Sushi,
 10009298,Cool Boarders,2024-03-19
 229903,CoolPaintr VR,2018-05-07
 10018773,Cop Officers 2: Police Simulator of NYPD,2027-12-31
@@ -3757,8 +3783,8 @@ title_id,title_name,release_date
 10003050,COTTOn 2 - Saturn Tribute,2021-09-29
 10003051,COTTOn Boomerang - Saturn Tribute,2021-09-29
 10003182,Cotton Fantasy,2022-05-20
-10018968,Cotton Reboot!,2026-10-22
 235249,Cotton Reboot!,2021-07-20
+10018968,Cotton Reboot!,2026-10-22
 10011263,Cotton Reboot! High Tension!,2026-10-22
 10015941,COTTOn RockWithYou,2026-08-05
 10016196,Couch Planes,
@@ -4408,6 +4434,7 @@ title_id,title_name,release_date
 234052,Deep Space Rush,2019-10-21
 10018019,Deep Space Shooter,2026-02-25
 10009109,Deep Space: Action Alien Shooter Sci-Fi Fire Game Simulator Death,2023-10-17
+10022007,Deep Sweep,2027-03-31
 10014088,Deep Under,2025-05-30
 10013310,"Deep, In the Forest",2025-02-14
 10002270,DeepOne,2023-07-27
@@ -4463,6 +4490,7 @@ title_id,title_name,release_date
 10000266,Demon's Tier+,2022-05-27
 10001575,DEMON'S TILT,2020-07-28
 10017479,Demon Castle Story,2026-06-11
+10020911,Demon Crisis,
 10002791,DEMON GAZE EXTRA,2022-01-06
 217044,DEMON GAZE II,2017-11-14
 10004426,Demon Hunter: Ascendance,2022-02-14
@@ -4486,6 +4514,7 @@ title_id,title_name,release_date
 10007643,Demons Of Asteborg,2023-10-20
 10007754,Demonschool,2025-11-19
 10014939,Demonspire,2025-12-19
+10021923,Denied the Grave,
 10015063,Denshattack!,2026-07-15
 10018937,Dentist Bling,2026-05-08
 232054,Deployment,2018-09-24
@@ -4564,6 +4593,7 @@ title_id,title_name,release_date
 216135,Dex,2016-07-11
 227113,DEXED™,2017-01-31
 10020533,Dexter Stardust : Adventures in Outer Space,2027-01-22
+10020242,DFootBall - A Drone Soccer Game,2026-12-17
 216142,DGenerationHD,2016-03-14
 200914,Diablo III: Eternal Collection,2014-08-18
 10000309,Diablo® II: Resurrected™,2021-09-23
@@ -4605,6 +4635,7 @@ title_id,title_name,release_date
 10008856,Digitris,2023-09-29
 10014141,Diluvian Winds,2025-07-17
 10010320,DimCom,2024-03-02
+10022082,Dimenshot,
 231086,Dimension Drive,2018-09-03
 10011823,Dimensional Animals,2026-09-15
 10018335,Dimensionals,2026-12-18
@@ -4708,6 +4739,7 @@ title_id,title_name,release_date
 234424,DOBUTSU SHOGI WORLD,2019-08-21
 10010640,Docked,2026-03-05
 10008999,Doctor Cat,2023-09-30
+10021413,Doctor Odd Duck,2026-12-11
 10012587,Doctor Simulator,2025-04-06
 10001197,Doctor Who: The Edge of Reality,2021-10-14
 234934,Doctor Who: The Edge of Time,2019-11-12
@@ -4743,6 +4775,7 @@ title_id,title_name,release_date
 10003616,Dojoran,2021-09-17
 200951,Doki-Doki Universe™,2013-12-10
 10002895,Doki Doki Literature Club Plus!,2021-06-30
+10022123,Doki Monsters: Quest,
 10009497,Dōkyūsei: Bangin' Summer - Home Edition,2025-04-30
 10018510,Doll Defenders,2026-05-07
 228698,Dollhouse,2019-05-23
@@ -4903,8 +4936,8 @@ title_id,title_name,release_date
 10016414,DRAGON QUEST MONSTERS: The Withered World,2026-12-03
 10008842,DRAGON QUEST VII Reimagined,2026-02-05
 235335,DRAGON QUEST XI S ECHOES OF AN ELUSIVE AGE - DEFINITIVE EDITION,2020-12-04
-10015962,Dragon Ruins,2025-09-05
 10010980,Dragon Ruins,2024-07-26
+10015962,Dragon Ruins,2025-09-05
 10016478,Dragon Ruins II,2025-11-28
 10020385,Dragon Ruins II: Aftermath,
 10006013,Dragon Run Classic,2022-09-23
@@ -5072,6 +5105,7 @@ title_id,title_name,release_date
 10019343,Dungeon Antiqua,2026-07-29
 10019400,Dungeon Antiqua 2,2026-08-19
 10010972,Dungeon Arsenal,2025-05-23
+10020509,DUNGEON ARTIFACT,
 10019302,Dungeon Bricker,2026-06-18
 10016953,Dungeon Clawler,2026-04-30
 10004092,Dungeon Color,2022-03-10
@@ -5188,8 +5222,8 @@ title_id,title_name,release_date
 10004258,EA SPORTS™ WRC,2023-10-31
 216171,Eagle Flight,2016-11-08
 234974,Eagle Island Twist,2021-05-28
-10006486,Earnest Evans Collection,2026-03-08
 10016678,Earnest Evans Collection,2025-12-25
+10006486,Earnest Evans Collection,2026-03-08
 221903,EARTH'S DAWN,2016-10-31
 222995,EARTH DEFENSE FORCE 5,2018-12-11
 10002862,EARTH DEFENSE FORCE 6,2024-07-25
@@ -5514,6 +5548,7 @@ title_id,title_name,release_date
 10014617,Everdream Village,
 227350,EVEREST VR,2017-10-02
 10001442,Evergate,2021-07-02
+10019044,Everholm,2027-01-07
 10005887,Everhood: Eternity Edition,2023-09-28
 10010257,everlasting flowers,2024-08-28
 10008365,Everlune,2023-07-04
@@ -5723,6 +5758,7 @@ title_id,title_name,release_date
 10010000,Farm Knight Adventures,2024-05-07
 10004696,Farm Manager 2022,2022-04-28
 10016275,Farm Manager World,2026-03-26
+10022216,Farm Market Tidy Up,
 10014246,Farm Restorer 2025,2026-12-31
 10015725,Farm Simulator 2026,2026-04-24
 10007326,Farm Slider,2023-04-14
@@ -5899,6 +5935,7 @@ title_id,title_name,release_date
 10009695,Find Love Or Die Trying,2024-11-22
 10004191,Find Me,2021-12-02
 10018914,Find My Frogs,2026-04-16
+10021102,Find My Frogs: Branches,2027-01-21
 10012223,Find Room 96,2025-01-21
 10015552,Find Sort Match,2025-08-28
 10006546,Find the Bug,2023-01-28
@@ -6153,6 +6190,7 @@ title_id,title_name,release_date
 10016793,Formula 2025: Grand Prix Heroes,2025-10-03
 10004804,Formula Bit Racing DX,2022-07-08
 10012804,Formula Legends,2025-09-18
+10022131,Formula Racing 2027,2027-12-31
 10015683,Formula Racing GP: Apex Overtaking,2025-07-19
 10012733,Formula Racing: Grand Prix League,2024-12-14
 10002219,Formula Retro Racing,2021-11-30
@@ -6401,6 +6439,7 @@ title_id,title_name,release_date
 10014766,Game & Console Supermarket: Business Simulator,2025-04-09
 10013937,Game Builder Tycoon,2025-05-07
 10000521,GAME DEV STORY,2021-02-11
+10020152,Game of Rebirth,2026-12-18
 10018172,Game Over Please: Puzzle Arcade Game PS4 & PS5,2026-05-29
 228752,GAME TENGOKU CruisinMix,2018-07-25
 10018248,"GAME The Strongest Job Is Apparently Not a Hero or a Sage, but an Appraiser (Provisional)!~Dungeon and Mystery Girl~",2026-04-23
@@ -6746,6 +6785,7 @@ title_id,title_name,release_date
 10010591,GoobnBalloonsDX,2024-09-12
 10001287,"GOOD DOG, BAD DOG",2020-06-02
 10010438,Good Guys,2024-03-14
+10021917,Good Home Only: A Pet Adoption Inspection Game,
 10016415,Good Knight's Sleep,2025-09-16
 10021073,Good President Simulator,
 232854,Goodbye Deponia,2019-01-30
@@ -6799,6 +6839,7 @@ title_id,title_name,release_date
 10018377,Grand Car Racing,2026-12-31
 10016392,Grand classic auto,2025-08-14
 201951,Grand Kingdom,2016-06-20
+10022136,Grand Medieval Empires,
 10016750,Grand Poker Casino,2025-10-24
 10004452,Grand Prix Racing,2022-02-11
 10011256,Grand Prix Racing Universal,2024-05-25
@@ -7170,8 +7211,8 @@ title_id,title_name,release_date
 10019225,Hazard Pay,
 10002185,Hazel Sky,2022-07-20
 201889,HBO GO,2014-12-09
-10007686,HBO Max,2023-05-31
 221898,HBO Max,2021-10-13
+10007686,HBO Max,2023-05-31
 10020938,He-Man and the Masters of the Universe™: Dragon Pearl of Destruction,2027-02-04
 10015210,Head Games,2025-08-01
 10006332,Headbangers in Holiday Hell,2022-12-21
@@ -7217,6 +7258,7 @@ title_id,title_name,release_date
 10015331,Heidi's Legacy : Mountains Calling,2027-01-21
 10006995,Heirs of the Kings,2023-02-16
 10015169,Heist Man,2025-05-15
+10010792,Heisting,2027-01-12
 10012485,Hela: of Mice & Magic,2026-12-01
 10001666,Helheim Hassle,2021-01-20
 10002349,Heliborne,2021-11-04
@@ -7431,6 +7473,7 @@ title_id,title_name,release_date
 10019025,Hoarder,
 228738,Hob,2017-09-25
 10003404,Hobo: Tough Life,2023-02-23
+10019304,Hockey Beasts,2027-01-22
 10013295,Hogcharm Roblosium,
 233041,Hoggy2,2019-07-22
 232447,Hogwarts Legacy,2023-02-10
@@ -7569,8 +7612,8 @@ title_id,title_name,release_date
 231095,Hotel Transylvania 3: Monsters Overboard,2018-07-10
 10001919,Hotel Transylvania: Scary-Tale Adventures,2022-03-11
 10002253,Hotel: A Resort Simulator,2023-12-31
-202006,Hotline Miami,2014-08-18
 10005940,Hotline Miami,2023-10-23
+202006,Hotline Miami,2014-08-18
 10006547,Hotline Miami 2: Wrong Number,2023-10-23
 202007,Hotline Miami 2: Wrong Number,2015-03-09
 231863,Hotshot Racing,2020-08-13
@@ -7581,8 +7624,8 @@ title_id,title_name,release_date
 10005439,House Builder,2022-07-15
 10018345,House Builder 2,2026-11-04
 10021350,House Builder 3,2027-12-31
-10014776,House Cleaner Simulator,2026-04-16
 10020844,House Cleaner Simulator,2026-11-13
+10014776,House Cleaner Simulator,2026-04-16
 10013236,House Fighters: Total Mess,2025-11-07
 10000044,House Flipper,2020-02-25
 10006545,House Flipper 2,2024-04-10
@@ -7802,8 +7845,8 @@ title_id,title_name,release_date
 10014455,Imprecision,
 235091,IN-VERT,2020-01-10
 221731,In Between,2019-10-07
-10000435,In Celebration of Violence,2020-11-24
 10010435,In Celebration of Violence,2024-03-08
+10000435,In Celebration of Violence,2020-11-24
 232793,In Death,2018-11-27
 10003901,In Extremis DX,2022-11-17
 10018662,In Fair Spirits,2026-07-03
@@ -7892,6 +7935,7 @@ title_id,title_name,release_date
 10003122,Inked: A Tale of Love,2021-09-10
 10018874,Inkling Cats : Beneath the dreams,2026-04-03
 10011644,inKONBINI: One Store. Many Stories,2026-04-30
+10022093,Inkshard Siege,
 231895,InkSplosion,2018-05-07
 10009584,Inkulinati,2024-02-22
 10014945,Inkventure,2025-06-06
@@ -8005,6 +8049,7 @@ title_id,title_name,release_date
 10016291,Island Farmer,2026-08-13
 228766,Island Flight Simulator,2017-06-20
 10015442,Island Market Simulator,2026-10-18
+10021039,Island of hearts,2027-02-05
 10011120,Island Of Winds,
 10015381,Island Rescue,2025-06-13
 10001289,Island Saver by NatWest,2020-05-13
@@ -8355,8 +8400,8 @@ title_id,title_name,release_date
 10014936,Kill The Emoji 2,2025-05-30
 10016820,KillCam FPS,2025-11-30
 10005847,Killer Frequency,2023-06-01
-10009210,Killer Klowns from Outer Space: The Game,2024-06-04
 10003978,Killer Klowns from Outer Space: The Game,
+10009210,Killer Klowns from Outer Space: The Game,2024-06-04
 221915,Killing Floor 2,2016-11-18
 10005321,Killing Floor 3,2025-07-24
 231690,Killing Floor: Incursion,2018-04-30
@@ -8490,6 +8535,7 @@ title_id,title_name,release_date
 229974,Konrad the Kitten,2018-02-23
 10014894,KORG Gadget for PlayStation,2025-06-26
 223046,Korix,2017-03-27
+10022145,KORRIDOR,
 10014181,Korza MOTOR,
 10016107,Kotenok,2025-10-15
 233531,Kotodama: The 7 Mysteries of Fujisawa,2019-06-03
@@ -8507,6 +8553,7 @@ title_id,title_name,release_date
 10003773,Krut: The Mythic Wings,2022-07-12
 10006108,Kukoos: Lost Pets,2022-12-06
 10018514,Kuky Adventure,2026-02-09
+10021233,KULIPARI : UNITED,2026-12-24
 10009041,Kumi-Daiko Beatoff,2023-11-09
 202363,Kung Fu Panda: Showdown of Legendary Legends,2015-12-01
 202358,Kung Fury: Street Rage - Ultimate Edition,2023-03-15
@@ -8656,6 +8703,7 @@ title_id,title_name,release_date
 10002971,Legal Dungeon,2022-04-05
 10005987,LEGEND BOWL,2023-08-09
 10005292,Legend of Arcadieu Bundle,2022-06-09
+10021525,Legend of Gladiator,2027-01-15
 10020993,Legend of Hand,2026-12-18
 10003452,Legend of Ixtona,2022-04-28
 202488,Legend of Kay Anniversary,2015-07-27
@@ -8678,8 +8726,8 @@ title_id,title_name,release_date
 10014884,Legends Aligned: Minis in Conflict,2025-05-30
 10013002,Legends BMX,2025-03-28
 232896,Legends of Catalonia,2018-11-01
-10000667,Legends of Ethernal,2020-09-23
 10001619,Legends of Ethernal,2020-10-30
+10000667,Legends of Ethernal,2020-09-23
 10013116,Legends of Heropolis DX,2025-07-17
 10001980,Legends of Talia: Arcadia,2021-04-08
 10011005,Legends of the Snoot,
@@ -8711,6 +8759,7 @@ title_id,title_name,release_date
 229812,LEGO® The Incredibles,2018-06-14
 10011346,LEGO® Voyagers,2025-09-15
 202508,LEGO® Worlds,2017-03-07
+10021791,Legolast Tiny Builder,
 229051,Legrand Legacy Tale of the Fatebounds,2019-10-02
 10012410,Leif's Adventure: Netherworld Hero,2024-12-19
 10014101,Leila,2025-04-17
@@ -9113,8 +9162,8 @@ title_id,title_name,release_date
 10015545,Mad Experiments: Escape Room - Sanctuary,
 10016127,Mad Games Tycoon 2,2026-03-26
 202765,Mad Max,2015-08-31
-10000978,Mad Rat Dead,2020-10-30
 10000500,Mad Rat Dead,2020-10-30
+10000978,Mad Rat Dead,2020-10-30
 202774,Madden NFL 16,2015-08-24
 202784,Madden NFL 17,2016-08-22
 216719,Madden NFL 18,2017-08-21
@@ -9341,6 +9390,7 @@ title_id,title_name,release_date
 10007509,Match Ventures 2,2023-04-03
 10008487,Match Village,2024-03-31
 10009034,Matchbox™ Driving Adventures,2024-09-20
+10005756,MATCHO,2027-03-03
 10001408,Matchpoint - Tennis Championships,2022-07-07
 10019204,Mate'Morphosis,2026-08-05
 10013581,Material Evidence,2025-03-07
@@ -9461,6 +9511,7 @@ title_id,title_name,release_date
 10004960,Melon Journey: Bittersweet Memories,2023-04-06
 10017577,MELON PARKER -We are Whatever Club!-,2026-11-26
 10018782,Melt Down,2026-05-15
+10021750,Meltopia,2027-02-05
 10012838,MELTY BLOOD: TWI-LUMINA PS4 & PS5,2027-04-21
 10000480,MELTY BLOOD: TYPE LUMINA,2021-09-30
 10004291,Meme Run 2,2022-01-25
@@ -9536,8 +9587,8 @@ title_id,title_name,release_date
 232571,Metal Wolf Chaos XD,2019-08-05
 10001499,Metal: Hellsinger,2022-09-15
 10010811,Metal: Hellsinger VR,2024-10-03
-10015923,Metaloid: Origin,2025-11-28
 10000940,Metaloid: Origin,2021-07-13
+10015923,Metaloid: Origin,2025-11-28
 10000555,Metamorphosis,2020-08-12
 10001029,Metaphor: ReFantazio,2024-10-11
 234034,Metaverse Keeper,2021-11-30
@@ -9601,8 +9652,8 @@ title_id,title_name,release_date
 10008393,Midnight Submersion - Nightmare Horror Story,2023-08-23
 10017538,Midnight Swamp,2026-05-29
 10004571,Might & Magic: Clash of Heroes - Definitive Edition,2023-07-20
-10003157,Mighty Aphid,2021-06-25
 10019284,Mighty Aphid,2026-05-31
+10003157,Mighty Aphid,2021-06-25
 10009007,Mighty Aphid 2,2024-02-29
 10002189,Mighty Fight Federation,2021-02-25
 10001725,Mighty Goose,2021-06-05
@@ -9638,8 +9689,8 @@ title_id,title_name,release_date
 10007578,MINABO - A walk through life,2023-04-28
 10015206,Minami Lane,2025-07-09
 10019543,Mind Diver,2026-08-26
-231431,Mind Labyrinth VR Dreams,2018-10-22
 10015308,Mind Labyrinth VR Dreams,2025-09-01
+231431,Mind Labyrinth VR Dreams,2018-10-22
 10013010,Mind Loop,2024-11-04
 10001824,Mind Maze,2021-07-20
 10015385,Mind Over Magnet,2025-08-15
@@ -9682,6 +9733,7 @@ title_id,title_name,release_date
 10002751,Minigolf Tour,2021-09-02
 10009516,Miniland Adventure,2024-01-31
 10017470,Minima,2026-02-13
+10021772,Minimal Chroma Enigma,2026-12-30
 10010392,Mining Mechs,2024-09-04
 10012421,Minishoot' Adventures,2026-03-03
 10017647,Ministry of Truth: False Memory,2027-12-31
@@ -9973,6 +10025,7 @@ title_id,title_name,release_date
 10007761,Mountain Racing,2023-03-29
 233508,Mountain Rescue Simulator,2019-11-22
 10010623,Mounted Knights Battle : Medieval Warrior Honor Simulator,2024-05-16
+10016823,Mourning Tide,
 10008969,Mouse Trap - The Board Game,2023-10-17
 10012945,MOUSE: P.I. For Hire,2026-04-16
 10003095,MouseBot: Escape from CatLab,2021-07-21
@@ -10330,8 +10383,8 @@ title_id,title_name,release_date
 10011249,Nephise: Ascension,2024-11-13
 225720,Neptune Flux,2017-08-07
 10007142,Neptunia Game Maker R:Evolution,2024-05-31
-10002152,Neptunia ReVerse,2021-06-08
 10002169,Neptunia ReVerse,
+10002152,Neptunia ReVerse,2021-06-08
 10009816,Neptunia Riders VS Dogoos,2025-01-31
 10000845,Neptunia Virtual Stars,2021-03-02
 10001022,Neptunia Virtual Stars,2021-03-05
@@ -10654,6 +10707,7 @@ title_id,title_name,release_date
 231954,Octahedron,2018-03-19
 10008263,Octo Curse,2023-05-25
 203183,Octodad: Dadliest Catch,2014-04-21
+10019509,OCTOGUN,2027-12-31
 10000244,Octonaut,2020-06-23
 10014094,OCTOPATH TRAVELER 0 PS4 & PS5,2025-12-04
 10005126,OCTOPATH TRAVELER II PS4＆PS5,2023-02-24
@@ -11011,8 +11065,8 @@ title_id,title_name,release_date
 10011027,Palworld,2024-09-24
 10006309,Pammy - Project: Summer Ice Pinball,2022-12-18
 10014670,Pampas and Selene,2025-11-07
-10009355,Pan'orama,2023-12-14
 10012627,Pan'orama,
+10009355,Pan'orama,2023-12-14
 234731,Pancake House,2020-06-23
 10020716,Panchito Delivery: Project Elevator,2026-09-16
 232746,Panda Hero,2019-01-14
@@ -11058,13 +11112,14 @@ title_id,title_name,release_date
 10008388,Paper Ghost Stories: Third Eye Open,2024-09-05
 10009532,Paper io 2,2024-04-12
 10020884,Paper Perjury,
+10018642,Paper Plane,2026-02-21
 10015122,Paper Plane,2025-04-25
 10014873,Paper Plane,2025-04-28
-10018642,Paper Plane,2026-02-21
 10010292,Paper Plane Arena - A Medieval Fantasy,2024-11-01
 10010290,Paper Plane Arena - Lost Places,2024-04-12
 10010294,Paper Plane Arena - Shamans,2024-12-13
 10010293,Paper Plane Arena - The Haunted House,2024-10-25
+10021282,Paper Plane Post,
 10021348,Paper Shredder,
 10009251,Paper Trail,2024-05-21
 203263,Paperbound,2015-03-30
@@ -11471,6 +11526,7 @@ title_id,title_name,release_date
 10015846,Pixicharm Collection 3,2025-06-29
 10017824,Pixicharm Collection 7,2025-12-05
 10017825,Pixicharm Collection 8,2025-12-12
+10021558,Pixoids,2026-12-22
 10012208,PIYOPOYON,2026-03-03
 10003216,Pizza Break,2022-04-22
 10003251,Pizza Break Head to Head,2021-07-29
@@ -11503,6 +11559,7 @@ title_id,title_name,release_date
 10009541,Planet of Lana,2024-04-16
 10011317,Planet of Lana II,2026-03-05
 229994,Planet of the Eyes,2017-09-11
+10002793,Planet Play: Greatest Board Games,2026-12-13
 10003888,Planet Quiz: Learn & Discover,2021-12-24
 232916,Planet RIX-13,2019-01-16
 10016850,PLANET WOW Wildlife Adventure,2026-05-21
@@ -11615,6 +11672,7 @@ title_id,title_name,release_date
 10010710,PolyDestroyer,
 10018225,Polygon Mayhem,
 10007606,POMBERO: The Lord of the Night,2024-06-07
+10021835,Pompeii Ruins,2027-01-30
 203458,Poncho,2015-11-03
 10021279,Pond Bloom,
 10000370,PONG Quest™,2020-05-29
@@ -11697,8 +11755,8 @@ title_id,title_name,release_date
 10001599,PRAEY FOR THE GODS,2021-12-14
 10002075,PRAGMATA,2026-04-17
 10019454,Pratfall,2027-12-31
-235288,Predator: Hunting Grounds,2020-04-24
 10011593,Predator: Hunting Grounds,2024-10-01
+235288,Predator: Hunting Grounds,2020-04-24
 10003763,Predecessor,2024-11-19
 10000993,Prehistoric Dude,2020-08-11
 10014996,Prehistoric Gal,2025-06-20
@@ -12550,6 +12608,7 @@ title_id,title_name,release_date
 10015745,Rise Eterna 2,2025-10-09
 10010806,Rise Eterna War,2024-08-22
 10005671,Rise of Fox Hero,2023-02-17
+10022111,Rise of Gun,
 10008255,Rise of Industry 2,2025-09-16
 233894,Rise of Insanity,2019-07-11
 203685,Rise of the Kasai™,2015-01-29
@@ -12763,6 +12822,7 @@ title_id,title_name,release_date
 10012918,Rookie Boxing,2024-10-25
 10017527,Rookie Knight,2025-11-10
 10013825,Rookie Table Tennis,2025-01-17
+10021685,Room for Homicide,2026-12-25
 10009824,Room of Depression,
 10000296,ROOMBO: FIRST BLOOD,2021-02-05
 10000904,Roommates,2020-09-01
@@ -12814,6 +12874,7 @@ title_id,title_name,release_date
 10017642,Rubber Duck Race Simulator,2026-12-31
 10010389,Rubber Hose Rampage,2024-04-04
 10008204,Rubberduck Wave Racer,2023-04-13
+10021845,Ruckus Express: The Missing Finale,
 10014383,Rudolph the Red-Nosed Reindeer,2025-09-26
 10014770,Rue Valley,2025-11-11
 10005992,Ruff Ghanor,2024-02-22
@@ -12976,6 +13037,7 @@ title_id,title_name,release_date
 10003140,Sally Face,2022-04-15
 10019255,Salt 2,
 10003231,Salt and Sacrifice,2022-05-10
+10021521,Salt and Sacrilege,2027-12-31
 211338,Salt and Sanctuary,2016-03-14
 10007906,Saltsea Chronicles,2023-10-12
 10011081,Salvation: Echoes of War,2026-08-31
@@ -13038,6 +13100,7 @@ title_id,title_name,release_date
 10005069,SAROS,2026-04-30
 10008447,Satisfactory,2025-11-04
 10021780,SATSU,
+10020096,Saturday AM: Battle Manga,2027-12-31
 210262,Saturday Morning RPG,2016-01-26
 10013538,Saturday Morning RPG: It's So Bad Edition,2025-07-01
 10005739,Saturnalia PS4 & PS5,2022-10-27
@@ -13192,6 +13255,7 @@ title_id,title_name,release_date
 10014108,SEDAP! A Culinary Adventure,2025-10-21
 10006542,Seduce Me - The Complete Story,2023-09-08
 10003792,Seduction: A Monk's Fate,2022-07-20
+10021876,Seed Crystal,2027-01-30
 10008989,Seed of Life,2024-05-29
 10001322,Seeds of Resilience,2020-12-18
 10018966,SEEK,2026-09-30
@@ -13203,6 +13267,7 @@ title_id,title_name,release_date
 10010885,SEKIMORIGAMI SAIEN,2024-09-13
 232898,Sekiro™: Shadows Die Twice,2019-03-21
 10013523,Sektori,2025-11-18
+10022088,Seleto in Puzzle Land PS4 & PS5,2027-12-31
 10010060,Self-Delusion,2024-10-31
 10004013,Self gunsbase: Online,
 10003591,Self gunsbase: PlayStation®4 Edition,2023-12-31
@@ -13439,8 +13504,8 @@ title_id,title_name,release_date
 10010621,Showgunners,2026-02-19
 10001604,SHOWTIME,2020-09-15
 10002257,SHOWTIME,
-10001602,Showtime Anytime,2020-09-15
 10002258,Showtime Anytime,
+10001602,Showtime Anytime,2020-09-15
 233586,Shred! 2 - ft Sam Pilgrim,2021-05-04
 10004197,Shred! Remastered,2022-07-15
 10002418,Shredders,2022-12-07
@@ -13669,6 +13734,7 @@ title_id,title_name,release_date
 10009203,Slitterhead,2024-11-08
 10005112,Slopecrashers,2025-08-07
 10018730,Slot Machine Casino & Capsules: Prize Party,2026-05-20
+10021477,Slot Shots Pinball Ultimate Edition,2027-01-14
 10021422,Slotline: Slot Car Incremental,2026-12-14
 10018077,Slots & Daggers,2026-05-15
 10018297,Slots Simulator,2026-12-31
@@ -13889,6 +13955,7 @@ title_id,title_name,release_date
 10010796,Sorry We're Closed,2025-03-06
 10021328,Sort The Bunnies,2026-11-30
 10021503,Sort Them Cars: Sorting Simulator,2026-12-04
+10021962,Sort Them Ducks,
 10016785,SortCraft,2025-10-10
 10010465,SOS OPS!,2024-12-02
 204289,Soul Axiom,2016-06-06
@@ -14098,8 +14165,8 @@ title_id,title_name,release_date
 10006495,Spirit Hunters: Infinite Horde,2023-07-19
 10011537,Spirit Mancer,2024-11-22
 10004685,Spirit of the Island,2023-10-19
-10001059,Spirit of the North,2020-08-19
 232707,Spirit of the North,2019-10-31
+10001059,Spirit of the North,2020-08-19
 10005813,Spirit of the North 2,2025-05-08
 10001854,Spirit Of The North: Enhanced Edition,2020-11-26
 10003470,Spirit Roots,2022-02-11
@@ -14240,8 +14307,8 @@ title_id,title_name,release_date
 10002872,Star+,2021-08-31
 10001579,Star99,2020-10-28
 232677,Starbear: Taxi,2018-11-06
-10016591,STARBITES,2026-05-21
 10012102,STARBITES,2025-10-15
+10016591,STARBITES,2026-05-21
 227196,StarBlood Arena,2017-04-10
 227229,Stardew Valley,2016-12-13
 230618,StarDrone,2018-01-17
@@ -14289,6 +14356,7 @@ title_id,title_name,release_date
 10001283,Station Manager,2021-04-22
 10020137,Station to Station,2026-11-26
 231736,STAY,2018-09-11
+10022032,Stay Close 2,
 10007986,Stay Out of the House,2023-06-16
 10016376,Stay Still,2025-10-03
 232990,"STAYCOOL,KOBAYASHI-SAN!:A RIVER CITY RANSOM STORY",2019-11-08
@@ -14366,6 +14434,8 @@ title_id,title_name,release_date
 10013350,Stone Age Meteor Rush,2025-03-29
 10017562,Stonebound,2025-11-24
 10002480,Stonefly,2021-06-01
+10021948,Stones Keeper II: Chaos Lord,
+10021947,Stones Keeper: Director's Cut,
 10010384,STOP10,2024-03-14
 10015000,Storage Hunter Bid War Simulator,2025-09-23
 10017770,Storage Hunter Simulator,2026-11-24
@@ -14589,8 +14659,8 @@ title_id,title_name,release_date
 10019595,SUPER ARABIAN,
 10004159,Super Arcade Football,2022-05-26
 10004171,Super Arcade Racing,2022-02-28
-10003465,Super Arcade Soccer 2021,2021-10-07
 10003172,Super Arcade Soccer 2021,2021-10-06
+10003465,Super Arcade Soccer 2021,2021-10-07
 10021234,Super Astro Cat PS4 & PS5,
 10018920,Super Battle Golf,
 227458,Super Blackjack Battle 2 Turbo Edition,2018-10-08
@@ -14988,8 +15058,8 @@ title_id,title_name,release_date
 10004531,Tardy,2024-01-26
 232153,Tarot Readings Premium,2019-04-15
 10011783,TARUTOBI,2025-10-07
-10001847,Tarzan VR™,2021-07-20
 10010103,Tarzan VR™,2024-06-18
+10001847,Tarzan VR™,2021-07-20
 10005184,Task Force Delta - Afghanistan,2022-06-15
 10000245,Task Force Kampas,2020-05-05
 10017996,Task Force Ranger - Breakpoint,2026-08-07
@@ -15480,6 +15550,7 @@ title_id,title_name,release_date
 10004969,The Jackbox Party Pack 9,2022-10-20
 10004971,The Jackbox Party Starter,2022-06-29
 10011363,The Jackbox Survey Scramble,2024-10-24
+10018358,The James Pond Legacy: The Pond Is Not Enough,
 10005149,The Jekoos,2022-05-06
 231435,The Journey Down: Chapter One,2018-05-28
 10010168,The Jumping Alphabet Soup - PS4 & PS5,2024-02-02
@@ -16007,6 +16078,7 @@ title_id,title_name,release_date
 231192,The Wild Eight,2020-10-27
 10005286,The Wine Story,2022-06-12
 10017135,The Witch's Bakery,2026-10-14
+10022121,The Witch's Errand,2027-01-31
 10005652,The Witch's House MV,2022-10-13
 224901,The Witch and the Hundred Knight 2,2018-03-26
 226877,The Witch and the Hundred Knight: Revival Edition,2016-03-01
@@ -16131,9 +16203,11 @@ title_id,title_name,release_date
 10021520,Tidy Little Cards,2027-01-28
 10020488,Tidy Town,
 10016438,Tidy Toys,2025-09-04
+10021639,Tidy Up History,
 10021842,Tidy Up Space,2030-12-31
 10021635,Tidy Up The Christmas Shop,2026-12-25
 10020870,Tidy Up the Flower Shop,
+10021445,Tidy Up the Flower Shop: Christmas,
 10021114,Tidy Up the Halloween Shop,
 10022052,Tidy Up the Little Boat,2030-12-31
 10021011,Tidy Up with Friends: At the Supermarket,2026-12-31
@@ -16141,6 +16215,7 @@ title_id,title_name,release_date
 10007649,TIEBREAK – GRAND SLAM EDITION,2024-08-22
 10007116,Tiger Blade,2023-12-20
 10017071,Tiger RPG Simulator,2026-12-31
+10006806,Tightrope Tabby,
 10010905,Tile Cross,2024-04-22
 10020351,Tile Flip,2026-10-02
 10013837,Tile Jong,2025-03-21
@@ -16197,6 +16272,7 @@ title_id,title_name,release_date
 204905,Tiny Brains,2013-09-10
 10015152,tiny Cats,2025-08-08
 10019406,Tiny Crown,2026-05-08
+10021409,Tiny Eden,
 10000861,Tiny Hands Adventure,2021-03-05
 10015223,Tiny Lands - Deluxe Edition,2025-10-02
 10017835,Tiny Lands 2,2026-05-14
@@ -16290,6 +16366,7 @@ title_id,title_name,release_date
 10015010,Tomba! 2 Special Edition,2025-12-15
 10010307,Tomba! Special Edition,2024-08-01
 10018227,Tombbound,2026-12-31
+10022139,Tombs of Myra,
 10008652,Tombstone Taxi,
 10009301,Tommy is my hero! PS4 & PS5,2025-09-10
 10000576,Tony and Clyde,2021-10-19
@@ -16415,6 +16492,7 @@ title_id,title_name,release_date
 10014774,TOY ROYALE BATTLE,2026-12-31
 10001327,Toy Soldiers HD,2021-10-21
 210975,Toy Soldiers War Chest,2015-08-10
+10022161,Toy Store Tidy Up,2027-01-31
 232733,Toy Stunt Bike: Tiptop's Trials,2018-11-27
 10011477,Toy Titan: Protector of Childhood Dreams,2026-03-20
 10009449,Toy Trains,2024-01-16
@@ -16438,6 +16516,8 @@ title_id,title_name,release_date
 10019506,Traffic Rush : Ultimate Drive,
 10019562,Traffic Survivor,2026-05-15
 10011514,TRAIL OUT,2026-03-05
+10022146,TRAIL RIDER,
+10019637,Trailblazer-MultiPlatform-PS-Integration,
 231630,Trailblazers,2018-05-07
 235234,Trailmakers,2022-12-08
 10002355,Trails and Traces: The Tomb of Thomas Tew,2021-04-23
@@ -16519,6 +16599,7 @@ title_id,title_name,release_date
 10002041,Treasures of The Roman Empire,2024-02-09
 10019339,Treetop Trials,
 10002134,Trek to Yomi,2022-05-05
+10021569,TREMEN,2027-01-28
 10013836,Trench Shooter : Warfare Tactics,2026-12-31
 10006527,Trenches,2023-01-20
 10002504,Trenga Unlimited,2021-12-31
@@ -16634,8 +16715,8 @@ title_id,title_name,release_date
 234779,TT Isle of Man - Ride on the Edge 2,2020-03-19
 10005573,TT Isle Of Man: Ride on the Edge 3,2023-05-11
 227516,Tubi: Free Movies & TV,2017-04-12
-10000658,TUESDAY MORNING。,
 10021367,TUESDAY MORNING。,2026-12-04
+10000658,TUESDAY MORNING。,
 220118,Tumble VR,2016-10-09
 222526,TumbleSeed,2017-05-01
 220119,Tumblestone,2016-07-25
@@ -16912,8 +16993,8 @@ title_id,title_name,release_date
 10001076,Unspottable,2021-06-16
 10018538,Untamed Isle,2026-04-21
 10004067,Until Dawn 2,2027-01-28
-10007897,Until Dawn™,2024-10-04
 205132,Until Dawn™,2015-08-24
+10007897,Until Dawn™,2024-10-04
 220134,Until Dawn™: Rush of Blood,2016-08-03
 10004949,Until the Last Plane,2022-11-30
 10004486,Until Then,2024-06-25
@@ -16965,8 +17046,8 @@ title_id,title_name,release_date
 10003017,Vagante,2022-01-27
 10012079,Vagrus - The Riven Realms,2025-03-31
 10016070,Valentine's Venture: True Love Odyssey,2025-08-31
-10002487,Valentine Candy Break,2021-02-05
 10002486,Valentine Candy Break,2021-02-05
+10002487,Valentine Candy Break,2021-02-05
 10004555,Valentine Candy Break 2,2022-02-04
 10004625,Valentine Candy Break 2 Head to Head,2022-02-11
 10002667,Valentine Candy Break Head to Head,2021-03-02
@@ -17064,6 +17145,7 @@ title_id,title_name,release_date
 205214,Vertical Drop Heroes HD,2017-02-14
 10009050,Vertigo 2,2024-01-15
 10020168,Vertigo Rush,
+10022185,Vertigo Rush Scavengers,
 10003491,VERY BAD DREAMS - PSVR2 EXCLUSIVE EDITION,2023-12-24
 10012707,VERY BAD DREAMS FREE DEMO,
 10003435,Very Very Valet,2022-03-14
@@ -17323,6 +17405,7 @@ title_id,title_name,release_date
 10013551,Water Blast Shooter - Wet Gun,2026-12-31
 10016474,Water Delivery,2025-10-30
 10014779,Water Sort Challenge,2025-04-11
+10021443,Watermelon,2027-01-14
 10010057,Watermelon Fruits Puzzle,2024-04-12
 10018170,Waterpark Manager Simulator,2026-06-12
 10017040,Waterpark Simulator,2026-07-31
@@ -17524,6 +17607,7 @@ title_id,title_name,release_date
 10011067,Wild West Tycoon,2024-07-12
 10014001,Wild Woods,
 10003512,Wildcat Gun Machine,2022-05-04
+10019765,Wilderings: The Lost Spring,2027-12-31
 10008205,Wildermyth: Console Edition,2024-10-22
 10000728,Wildfire,2020-12-03
 10004730,Wildgate,2025-07-22
@@ -17959,6 +18043,7 @@ title_id,title_name,release_date
 10004386,ZJ the Ball Challenge (Level 5C),2022-01-16
 10006460,ZJ the Ball Special,2022-12-18
 10013360,Zlorp Adventures,2025-01-20
+10022113,Zod Eats the Universe,2027-02-01
 10011494,Zodiac Quest,2024-07-01
 10012728,ZOE Begone!,2025-09-17
 234821,ZOMB,2020-02-05
@@ -18317,8 +18402,8 @@ title_id,title_name,release_date
 10000772,風雨来記4,2021-07-07
 10010728,風雨来記5,2025-07-30
 200972,魔界戦記ディスガイア５,2015-10-05
-10000677,魔界戦記ディスガイア6,2021-01-20
 10003355,魔界戦記ディスガイア6,2022-06-15
+10000677,魔界戦記ディスガイア6,2021-01-20
 10012149,黄昏に潜む梟と、明け方の昴,2024-12-19
 10000856,黄泉ヲ裂ク華,
 217754,龍が如く６　命の詩。,2018-04-16
